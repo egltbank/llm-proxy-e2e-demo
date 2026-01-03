@@ -1,0 +1,13 @@
+{
+  "kind": "ServiceAccountKeySecret",
+  "attributes": {
+    "clientID": "c3db118f-d350-4de8-8ea3-89a40e71d333",
+    "clientSecret": "Q5ZOwn.I8G8--mOU..ySj4LO1h",
+    "privateKey": "-----BEGIN RSA PRIVATE KEY-----\\nMIIEowIBAAKCAQEAu+tlMaFd0Sq7aMChFoWs9EDegg3Nho1dOz0bXiyTjk6sxZmx\\nzv4Um9sGGOi3APgwE1fzTBt7Sb78SZbPImEXS31WK1N6wrDH8F0DbacTtiukHL8F\\nby+mstHprXH2ZqJanUq8IuVaNaIXc0dn+UI4HEQj3rNMswSn5K3Fs095PfZTWL8q\\nrZqhEGfuN86SA7Glgm1Y+Tk8pGKwth9NnLqbK7eT3VmEHt6BiIZQEAlZSebvSu0U\\nZ7vBrIMe4iECqr/CvVhrmftiwv7BaJq8Uam8g0tnPVg6ddPgAj1ayx3+r71vQ3AU\\nFnuQVN4pHEFcRb3OtCUyxZMsWcOe995qAO+oCwIDAQABAoIBAAb0Ed2BRBBuTVr1\\n7cAAmEK9d75GNnmpF28OtsmISrl0Tc5N/pdTLX4K37HiQotFo7nDglwplClJaNps\\nOyPhhdQkQiD+SMeVdQB+4JaZHRCbksoBg3j2wWtSexwQ4HYxwbqaPlXoOKtNYSLB\\n3KYLfjoFh3JBHjBtlqzOhUc6RJk3SN8SP61bC2GBca2EEsRkU12PkS93aZMPXS2m\\nnmcUQt93yaonsqyS80aa17NDkgQVH3oBdiuwovSDbVoJGd3Ci0MvEz4YiCi+DhHid\\nN7TK9TQHfFkA4XcwObhgjN4kV+UUKitaAXw8rRegfrfRYWs/DQC5d0UtzzpIDm0O\\nNMMPmYECgYEAzMX3STbTezqnhLaL4NAr3e22vKfEU1htmM31Lr9i17NKJu5NA3Z/\\nPF1lGRKSljQfI1z+SIbyHYeBM2ARezKziWdfpt2rpRtv1kRT5reYm0W+B0n4vb+O\\n+WW2knlZmJXQHAqyQwYHodW0f+nnEZG+nCtoUjlkVPB8YrEslWxe68ECgYEA6u4V\\nZLm8nnCjC430b+lnnPGekXD1Rsd6MC+NGRf8j5EZqNwhZc0CA3Mr0kxk7i3cgr8p\\ndhVlUnp3sbK6yfcfmkpLm5IGcZZ83j+mws9O4xAV8FCQhrvKju1cvbCLSH956gW7\\n7wUI2hceAxtUJNgNGx86FIYoQNzzISI1EcfwNssCgYEAk/GvQJk43743y31rwAgG\\nuXeGX/TBtgmcXRroOlcR3Y9uUoQ25fqV4JIFecDeYWDU4mLMYLAGeuksomaVGrI9\\n3lbuV4ut+ELDYUXKbFVXD0+rBG8gJE8ix/MBnf/IiKIsUiY0NpJDr1vL5eKjDCGF\\nWiVOYKGQaIG7DD6/XFGInsECgYBk8eg/X4+shLmKPXTKoX/j7+4ykFbUEuJt0gDO\\nx3++MJrV88Bl/bDfyp0Jv8mejhYyF/G4y3i99+F2eVXJcmYh5cqXDie2pvMAjFkb\\nW/iJmF/U4sk3G3nt8A/pcfJnNF8uL0iRa5hiHYzHyPZe3nbDMKfEKeEh/c56bjhf\\na4nMAQKBgDzT9JdHn46SV7/2NR43ebDFP1K+XqqMdO6jVi5xN2q8D/yF29MUo9NZ\\npTLdN8qecZWuN4/bloxj3Q3oUBJBlKthI30Hb6/trQLpWwmNMQA8FNtv3TP1L1Ah\\n+xSj4gqNzzFNQQqZeM1DU5hRC4eoUZR2oj9WWDFFUN3CBHnujn6t\\n-----END RSA PRIVATE KEY-----",
+    "privateKeyID": "711d513d-354d-4192-8036-e441c06ad295",
+    "serviceAccountID": "1e551b35-c113-485b-acaf-d6c18e7bc376",
+    "serviceAccountName": "sa-llm-platform-core-e2e",
+    "tenantKey": "llm-platform",
+    "tokenURI": "https://devplatform.tcsbank.ru/api/v1/oauth2/token"
+  }
+}

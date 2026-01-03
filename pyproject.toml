@@ -1,0 +1,37 @@
+[tool.poetry]
+name = "e2e_backend"
+version = "0.1.0"
+description = "e2e tests for llm proxy platform"
+authors = ["Лебедев Егор Андреевич <eg.a.lebedev@tbank.ru>"]
+readme = "README.md"
+
+
+[tool.poetry.dependencies]
+python = ">=3.12,<4.0"
+requests = "^2.23.3"
+pytest = "^8.3.4"
+allure-pytest = "^2.13.5"
+flask = ">=2.0.1"
+cryptography = ">=36.0.0"
+pyjwt = ">=2.3.0"
+pytest-rerunfailures = "^12.0"
+pydantic = "^2.0.0"
+python-dotenv = ">=1.1.0"
+thermostat-openfeature-provider = "1.4.0"
+
+[tool.poetry.group.dev.dependencies]
+flake8 = "^7.1.1"
+black = "^25.1.0"
+
+[tool.pytest.ini_options]
+addopts = "--reruns 0 --reruns-delay 5 --allure-no-capture"
+allure.disable.parameters = true
+
+[[tool.poetry.source]]
+name = "registry"
+url = "https://registry.tcsbank.ru/repository/pypi-all/simple"
+priority = "primary"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

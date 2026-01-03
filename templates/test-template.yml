@@ -1,0 +1,42 @@
+.test-template:
+  image: docker-hosted.artifactory.tcsbank.ru/python/3.12/ci/poetry/1:latest
+
+  variables:
+    ALLURE_RESULTS_DIR: tmp/allure-results
+    ALLURE_PROJECT_ID: "3010"
+    ALLURE_LAUNCH_CLOSE: "true"
+
+  stage: test
+
+  before_script:
+    - poetry config virtualenvs.create false
+    - poetry install --no-interaction
+    - mkdir -p "${ALLURE_RESULTS_DIR}"
+    - curl -fsSL https://s3-msk.tinkoff.ru/qa-coretech-public/allure-uploader/linux-amd64/latest/allure-uploader -o /usr/local/bin/allure-uploader
+    - chmod a+x /usr/local/bin/allure-uploader
+
+  script:
+    - |
+      if [ "$TARGET_ENV" == "prod" ]; then
+        pytest -s -v -k "test_chat_" --alluredir="${ALLURE_RESULTS_DIR}" --clean-alluredir --reruns=2 --disable-warnings -q
+      else
+        pytest -s -v --alluredir="${ALLURE_RESULTS_DIR}" --clean-alluredir --reruns=2 --disable-warnings -q
+      fi
+    - ls -la "${ALLURE_RESULTS_DIR}"
+
+  after_script:
+    - |
+      if [ "$TARGET_ENV" == "prod" ]; then
+        export ALLURE_LAUNCH_NAME="LLM Proxy e2e launch PROD $(date -d '+3 hours' '+%d-%m-%Y %H:%M')"
+      else
+        export ALLURE_LAUNCH_NAME="LLM Proxy e2e launch DEV $(date -d '+3 hours' '+%d-%m-%Y %H:%M')"
+      fi
+    - allure-uploader upload "$ALLURE_RESULTS_DIR" --summary-file=summary.json || echo "Allure upload failed"
+
+  artifacts:
+    when: always
+    paths:
+      - "${ALLURE_RESULTS_DIR}/"
+    expire_in: 1 week
+
+  allow_failure: true
